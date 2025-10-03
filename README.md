@@ -1,16 +1,39 @@
-# introduction_screen
+# Onboarding App 🚀
 
-A new Flutter project.
+A simple Flutter onboarding screen project where users can swipe through intro screens with **Skip, Next, and Done** options.  
+This project is part of my Flutter learning journey.  
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## 📸 Preview
+(Add screenshots later if you want)
 
-A few resources to get you started if this is your first Flutter project:
+---
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## 🛠️ Built With
+- [Flutter](https://flutter.dev/)  
+- Dart  
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+---
+
+## ✨ Features
+- Smooth page indicator  
+- Skip, Next, and Done navigation buttons  
+- Clean onboarding flow design  
+
+---
+
+## 📂 Project Structure
+- `lib/intro_screens/` → Contains intro screen pages  
+- `lib/main.dart` → Entry point of the app  
+
+---
+
+## 🚀 Getting Started
+Clone the repo and run:
+
+```bash
+git clone https://github.com/YOUR-USERNAME/YOUR-REPO-NAME.git
+cd YOUR-REPO-NAME
+flutter pub get
+flutter run
